@@ -1,0 +1,4 @@
+1-2- La ley que queda aprendida es la ley 25.326, en sus artículos 5 y 6, donde habla sobre el consentimiento de las personas sobre compartir su información
+3.Podria denunciarse en la Oficina Especializada en Ciberdelitos del Ministerio Publico Fiscal o a través de la Dirección Nacional de Protección de Datos Personales a través de la pagina web argentina.gob.ar por el incumplimiento de la Ley de Protección de Datos Personales.
+4.la responsabilidad del dueño es pedir una disculpa formalmente, tomar las decisiones necesarias para enmendar el error que se cometió
+la responsabilidad del programador es eliminar todo lo que no se tengan consentimiento y lo que no debe estar hay.
